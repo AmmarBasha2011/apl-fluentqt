@@ -1,0 +1,20 @@
+{
+  "name": "fluentqt",
+  "package": "fluentqt",
+  "version": "1.0.0",
+  "title": "مكتبة fluentqt للغة APL",
+  "description": "مكتبة fluentqt للغة APL. كلمات عربية للغة APL تلف حزمة fluentqt.",
+  "entry": "fluentqt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fluentqt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fluentqt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fluentqt"
+}
